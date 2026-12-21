@@ -2,7 +2,7 @@
 <img src="assets/me.svg" width="400" alt="Affan Orakzai, rendered as a dot matrix">
 </div>
 <div align="center">
-<a href="https://github.com/orkkz">
+<a href="https://github.com/whatastickleydude">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=FF0000&center=true&vCenter=true&width=560&lines=Affan+Orakzai;ML+Engineer+%26+FullStack+Developer;01100011+01101111+01100100+01100101" alt="typing banner">
 </a>
 </div>
@@ -12,16 +12,16 @@
 
 
 <!-- Badges -->
-<a href="https://github.com/orkkz">
-  <img src="https://komarev.com/ghpvc/?username=orkkz&label=Profile%20Views&color=764ba2&style=flat-square&base=1700" alt="Profile Views"/>
+<a href="https://github.com/whatastickleydude">
+  <img src="https://komarev.com/ghpvc/?username=whatastickleydude&label=Profile%20Views&color=764ba2&style=flat-square&base=1700" alt="Profile Views"/>
 </a>
 &nbsp;
-<a href="https://github.com/orkkz?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Forkkz&query=%24.public_repos&suffix=%2B&label=Repositories&style=flat-square&color=f093fb&labelColor=1a1b26" alt="Repositories"/>
+<a href="https://github.com/whatastickleydude?tab=repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fwhatastickleydude&query=%24.public_repos&suffix=%2B&label=Repositories&style=flat-square&color=f093fb&labelColor=1a1b26" alt="Repositories"/>
 </a>
 &nbsp;
-<a href="https://github.com/orkkz?tab=followers">
-  <img src="https://img.shields.io/github/followers/orkkz?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
+<a href="https://github.com/whatastickleydude?tab=followers">
+  <img src="https://img.shields.io/github/followers/whatastickleydude?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
 </a>
 
 </div>
@@ -62,11 +62,11 @@ currently_building:
 <img src="assets/STATS.png" alt="Header"/>
 
 <div align="center">
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=orkkz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=FF4500&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=whatastickleydude&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=FF4500&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
 &nbsp;
-<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=orkkz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=whatastickleydude&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=c9d1d9"/>
 <br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=orkkz&bg_color=0d1117&color=DC143C&line=FF4500&point=c9d1d9&area=true&area_color=DC143C&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=whatastickleydude&bg_color=0d1117&color=DC143C&line=FF4500&point=c9d1d9&area=true&area_color=DC143C&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 </div>
 <br/>
 
