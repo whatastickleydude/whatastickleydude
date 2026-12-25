@@ -49,15 +49,6 @@ currently_building:
   - Personal AI Agent 
 
 ```
-
-## My Git Bonsai
-
-<div align="center">
-  <a href="https://github.com/egorthinks/git-bonsai">
-    <img src="output/bonsai-growth.gif" width="384" alt="A pixel-art bonsai grown from my GitHub history" />
-  </a>
-</div>
-
 <!-- <br/> -->
 <div align="center">
 <img src="assets/techstack.png" alt="Header" width="600"/>
